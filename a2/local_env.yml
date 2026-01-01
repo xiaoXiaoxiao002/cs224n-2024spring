@@ -1,0 +1,11 @@
+name: cs224n_a2
+channels:
+  - defaults
+  - pytorch
+dependencies:
+  - python=3.10
+  - numpy
+  - tqdm
+  - docopt
+  - pytorch=2.1.2
+  - torchvision
